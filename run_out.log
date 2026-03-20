@@ -1,0 +1,168 @@
+
+======================================================================
+
+Rekordbox Link v1.1.0
+Updates          https://github.com/grufkork/rkbx_link/releases/latest
+Get a license    https://3gg.se/products/rkbx_link
+Repo and docs    https://github.com/grufkork/rkbx_link
+Missing a feature? Spotted a bug? Just shoot me a message!
+
+======================================================================
+
+[0m[37m[Update]  Checking for updates...
+[0m[37m[Update]  Program up to date (v1.1.0)
+[0m[37m[Update]  Auto update disabled, skipping offset update check
+[0m[36m[Parser]  Masterdeck index
+[0m[36m[Parser]  Parsing pointer: 05737C48 20 278 124
+[0m[36m[Parser]  Current BPM
+[0m[36m[Parser]  Parsing pointer: 0564B038 0 2B0 1A0
+[0m[36m[Parser]  Sample position
+[0m[36m[Parser]  Parsing pointer: 0564B038 0 2B0 130
+[0m[36m[Parser]  Track info
+[0m[36m[Parser]  Parsing pointer: 05737C48 20 410 80 168 F0 0
+[0m[36m[Parser]  ANLZ path
+[0m[36m[Parser]  Parsing pointer: 057696B8 8 3F0 0
+[0m[36m[Parser]  Current BPM
+[0m[36m[Parser]  Parsing pointer: 0564B038 8 2B0 1A0
+[0m[36m[Parser]  Sample position
+[0m[36m[Parser]  Parsing pointer: 0564B038 8 2B0 130
+[0m[36m[Parser]  Track info
+[0m[36m[Parser]  Parsing pointer: 05737C48 20 410 88 168 F0 0
+[0m[36m[Parser]  ANLZ path
+[0m[36m[Parser]  Parsing pointer: 057696B8 10 3F0 0
+[0m[36m[Parser]  Current BPM
+[0m[36m[Parser]  Parsing pointer: 0564B038 10 2B0 1A0
+[0m[36m[Parser]  Sample position
+[0m[36m[Parser]  Parsing pointer: 0564B038 10 2B0 130
+[0m[36m[Parser]  Track info
+[0m[36m[Parser]  Parsing pointer: 05737C48 20 410 90 168 F0 0
+[0m[36m[Parser]  ANLZ path
+[0m[36m[Parser]  Parsing pointer: 057696B8 18 3F0 0
+[0m[36m[Parser]  Current BPM
+[0m[36m[Parser]  Parsing pointer: 0564B038 18 2B0 1A0
+[0m[36m[Parser]  Sample position
+[0m[36m[Parser]  Parsing pointer: 0564B038 18 2B0 130
+[0m[36m[Parser]  Track info
+[0m[36m[Parser]  Parsing pointer: 05737C48 20 410 98 168 F0 0
+[0m[36m[Parser]  ANLZ path
+[0m[36m[Parser]  Parsing pointer: 057696B8 20 3F0 0
+[0m[36m[Parser]  Masterdeck index
+[0m[36m[Parser]  Parsing pointer: 0442C088 0 220 1068
+[0m[36m[Parser]  Current BPM
+[0m[36m[Parser]  Parsing pointer: 0444BDF8 0 238 198
+[0m[36m[Parser]  Sample position
+[0m[36m[Parser]  Parsing pointer: 0443F630 110 1E1C
+[0m[36m[Parser]  Track info
+[0m[36m[Parser]  Parsing pointer: 0443F630 110 1E18
+[0m[36m[Parser]  ANLZ path
+[0m[36m[Parser]  Parsing pointer: 0443F630 110 1BC
+[0m[36m[Parser]  Current BPM
+[0m[36m[Parser]  Parsing pointer: 0444BDF8 0 238 130
+[0m[36m[Parser]  Sample position
+[0m[36m[Parser]  Parsing pointer: 0443F630 830 E0 0
+[0m[36m[Parser]  Track info
+[0m[36m[Parser]  Parsing pointer: 0444BDF8 8 238 198
+[0m[36m[Parser]  ANLZ path
+[0m[36m[Parser]  Parsing pointer: 0443F630 118 1E1C
+[0m[36m[Parser]  Current BPM
+[0m[36m[Parser]  Parsing pointer: 0443F630 118 1E18
+[0m[36m[Parser]  Sample position
+[0m[36m[Parser]  Parsing pointer: 0443F630 118 1BC
+[0m[36m[Parser]  Track info
+[0m[36m[Parser]  Parsing pointer: 0444BDF8 8 238 130
+[0m[36m[Parser]  ANLZ path
+[0m[36m[Parser]  Parsing pointer: 0443F630 838 E0 0
+[0m[36m[Parser]  Current BPM
+[0m[36m[Parser]  Parsing pointer: 0444BDF8 10 238 198
+[0m[36m[Parser]  Sample position
+[0m[36m[Parser]  Parsing pointer: 0443F630 120 1E1C
+[0m[36m[Parser]  Track info
+[0m[36m[Parser]  Parsing pointer: 0443F630 120 1E18
+[0m[36m[Parser]  ANLZ path
+[0m[36m[Parser]  Parsing pointer: 0443F630 120 1BC
+[0m[36m[Parser]  Current BPM
+[0m[36m[Parser]  Parsing pointer: 0444BDF8 10 238 130
+[0m[36m[Parser]  Sample position
+[0m[36m[Parser]  Parsing pointer: 0443F630 840 E0 0
+[0m[36m[Parser]  Track info
+[0m[36m[Parser]  Parsing pointer: 0444BDF8 18 238 198
+[0m[36m[Parser]  ANLZ path
+[0m[36m[Parser]  Parsing pointer: 0443F630 128 1E1C
+[0m[36m[Parser]  Current BPM
+[0m[36m[Parser]  Parsing pointer: 0443F630 128 1E18
+[0m[36m[Parser]  Sample position
+[0m[36m[Parser]  Parsing pointer: 0443F630 128 1BC
+[0m[36m[Parser]  Track info
+[0m[36m[Parser]  Parsing pointer: 0444BDF8 18 238 130
+[0m[36m[Parser]  ANLZ path
+[0m[36m[Parser]  Parsing pointer: 0443F630 848 E0 0
+[0m[36m[Parser]  Masterdeck index
+[0m[36m[Parser]  Parsing pointer: 03C2C088 0 220 1068
+[0m[36m[Parser]  Current BPM
+[0m[36m[Parser]  Parsing pointer: 03C4BDF8 0 238 198
+[0m[36m[Parser]  Sample position
+[0m[36m[Parser]  Parsing pointer: 03C3F630 110 1E1C
+[0m[36m[Parser]  Track info
+[0m[36m[Parser]  Parsing pointer: 03C3F630 110 1E18
+[0m[36m[Parser]  ANLZ path
+[0m[36m[Parser]  Parsing pointer: 03C3F630 110 1BC
+[0m[36m[Parser]  Current BPM
+[0m[36m[Parser]  Parsing pointer: 03C4BDF8 0 238 130
+[0m[36m[Parser]  Sample position
+[0m[36m[Parser]  Parsing pointer: 03C3F630 830 E0 0
+[0m[36m[Parser]  Track info
+[0m[36m[Parser]  Parsing pointer: 03C4BDF8 8 238 198
+[0m[36m[Parser]  ANLZ path
+[0m[36m[Parser]  Parsing pointer: 03C3F630 118 1E1C
+[0m[36m[Parser]  Current BPM
+[0m[36m[Parser]  Parsing pointer: 03C3F630 118 1E18
+[0m[36m[Parser]  Sample position
+[0m[36m[Parser]  Parsing pointer: 03C3F630 118 1BC
+[0m[36m[Parser]  Track info
+[0m[36m[Parser]  Parsing pointer: 03C4BDF8 8 238 130
+[0m[36m[Parser]  ANLZ path
+[0m[36m[Parser]  Parsing pointer: 03C3F630 838 E0 0
+[0m[36m[Parser]  Current BPM
+[0m[36m[Parser]  Parsing pointer: 03C4BDF8 10 238 198
+[0m[36m[Parser]  Sample position
+[0m[36m[Parser]  Parsing pointer: 03C3F630 120 1E1C
+[0m[36m[Parser]  Track info
+[0m[36m[Parser]  Parsing pointer: 03C3F630 120 1E18
+[0m[36m[Parser]  ANLZ path
+[0m[36m[Parser]  Parsing pointer: 03C3F630 120 1BC
+[0m[36m[Parser]  Current BPM
+[0m[36m[Parser]  Parsing pointer: 03C4BDF8 10 238 130
+[0m[36m[Parser]  Sample position
+[0m[36m[Parser]  Parsing pointer: 03C3F630 840 E0 0
+[0m[36m[Parser]  Track info
+[0m[36m[Parser]  Parsing pointer: 03C4BDF8 18 238 198
+[0m[36m[Parser]  ANLZ path
+[0m[36m[Parser]  Parsing pointer: 03C3F630 128 1E1C
+[0m[36m[Parser]  Current BPM
+[0m[36m[Parser]  Parsing pointer: 03C3F630 128 1E18
+[0m[36m[Parser]  Sample position
+[0m[36m[Parser]  Parsing pointer: 03C3F630 128 1BC
+[0m[36m[Parser]  Track info
+[0m[36m[Parser]  Parsing pointer: 03C4BDF8 18 238 130
+[0m[36m[Parser]  ANLZ path
+[0m[36m[Parser]  Parsing pointer: 03C3F630 848 E0 0
+[0m[37m[App]  Rekordbox versions available: ["7.2.2", "6.8.5", "5.8.7"]
+[0m[37m[App]  Targeting Rekordbox version: 5.8.7
+[0m[37m[BeatKeeper]  Active modules:
+[0m[37m[BeatKeeper]   - Ableton Link
+[0m[37m[BeatKeeper]   - OSC
+[0m[37m[BeatKeeper]   - Monitor
+[0m[37m[BeatKeeper]  Looking for Rekordbox...
+
+[0m[31m[BeatKeeper]  Read memory failed: Error code 87 is not supported by this library
+[0m[37m[BeatKeeper]      Try the following:
+[0m[37m[BeatKeeper]      - Wait for Rekordbox to start and load a track
+[0m[37m[BeatKeeper]      - Ensure you have selected the correct Rekordbox version in the config
+[0m[37m[BeatKeeper]      - Check the number of decks in the config
+[0m[37m[BeatKeeper]      - Update the offsets and program
+[0m[37m[BeatKeeper]      If nothing works, wait for an update, or enable Debug in config and submit this entire error message on an Issue on GitHub.
+[0m[36m[BeatKeeper]  Pointer: [3C4BDF8, 0, 238, 198]
+[0m[36m[BeatKeeper]  Address: A118A110A108A100
+[0m[37m[BeatKeeper]  ...
+[0m[37m[BeatKeeper]  ...
+[0m[37m[BeatKeeper]  ...

@@ -1,0 +1,12 @@
+# Minimal config: emits JSON deck_state lines only
+
+# Enable debug logs
+app.debug false
+
+# Supported versions: 6.8.5, 7.2.2
+keeper.rekordbox_version 6.8.5
+# Number of active decks in Rekordbox (1-4)
+keeper.decks 2
+
+# JSON snapshot interval (milliseconds)
+monitor.interval_ms 200
